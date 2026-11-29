@@ -1,0 +1,14 @@
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:3008:3000"
+    volumes:
+      - .:/app
+      - t8_modules:/app/node_modules
+      - t8_next:/app/.next
+    environment:
+      NEXT_TELEMETRY_DISABLED: "1"
+volumes:
+  t8_modules:
+  t8_next:
