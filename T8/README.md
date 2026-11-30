@@ -3,6 +3,10 @@
 Aplicación web de atención médica construida con Next.js 16 App Router,
 TypeScript y React 19.
 
+- Repositorio: https://github.com/celtaced/kfsj/tree/main/T8
+- Sitio local: http://localhost:3008
+- Sitio público: pendiente de desplegar en Vercel
+
 ## Rutas
 
 | Ruta | Contenido |
