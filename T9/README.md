@@ -1,8 +1,7 @@
-# T9 — Propuesta técnica: Colección Numismática SV
+# T9 — Sistema de captación y administración de leads para LeadSpark
 
-Propuesta para una aplicación web que permite consultar emisiones numismáticas
-de El Salvador y llevar un registro privado del estado y condición de la
-colección personal.
+Propuesta técnica para centralizar la captación de prospectos, asignación,
+seguimiento comercial y medición del embudo de LeadSpark.
 
 ## Entregables
 
@@ -12,12 +11,12 @@ colección personal.
 ## Alcance de esta entrega
 
 T9 solicita una **propuesta técnica**, no construir ni desplegar la aplicación.
-No se creó ni se necesita ahora un proyecto de Supabase, Vercel, AWS u otro
-servicio. La propuesta recomienda opciones gratuitas para un piloto y explica
-sus límites y los pasos necesarios para una futura puesta en producción.
+No se creó ni se necesita ahora un proyecto de Supabase, Vercel, AWS ni otra
+integración. La propuesta distingue una demo gratuita con datos sintéticos de
+la operación real con datos personales de prospectos.
 
 ## Material académico aplicado
 
-Se incorporan los temas de QA y testing, Docker, Docker Compose, cloud/AWS,
-seguridad DevSecOps, CI/CD con GitHub Actions, Vibe Coding y comunicación de
-valor revisados en el Módulo 5.
+Se incorporan los temas de arquitectura, APIs, autenticación, persistencia,
+QA/testing, Docker/Compose, cloud/AWS, DevSecOps, CI/CD con GitHub Actions,
+Vibe Coding y comunicación de valor revisados en el curso.

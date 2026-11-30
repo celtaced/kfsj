@@ -1,4 +1,4 @@
-name: CI-CD Numismatica SV
+name: CI-CD LeadSpark
 
 on:
   pull_request:
