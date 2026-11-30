@@ -1,7 +1,7 @@
 # Propuesta técnica — Colección Numismática SV
 
-**Tarea:** T9 · Propuesta técnica de sistema  
-**Versión:** 1.0 · 30 de noviembre de 2026  
+**Tarea:** T9 · Propuesta técnica de sistema
+**Versión:** 1.0 · 30 de noviembre de 2026
 **Tipo de iniciativa:** MVP académico y piloto comunitario no comercial
 
 ## 1. Resumen ejecutivo
